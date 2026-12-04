@@ -3,6 +3,7 @@ import { env } from 'vite-hub/env'
 export default defineNuxtConfig({
   modules: [
     'vite-hub/nuxt',
+    'vite-doctor/nuxt',
     '@nuxt/eslint',
     '@nuxt/ui',
     '@vueuse/nuxt',

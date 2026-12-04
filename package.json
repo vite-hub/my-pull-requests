@@ -12,7 +12,8 @@
     "preview": "nuxt preview",
     "lint": "eslint .",
     "test": "node --experimental-test-module-mocks --test tests/activity-query.test.ts tests/forge-activity.test.ts tests/github-getters.test.ts",
-    "typecheck": "nuxt typecheck"
+    "typecheck": "nuxt typecheck",
+    "check:doctor": "vite-doctor . --strict --host-extensions --max-warnings 0 --baseline doctor-baseline.json --new-only"
   },
   "dependencies": {
     "@iconify-json/lucide": "^1.2.147",
@@ -46,6 +47,7 @@
     "nuxt": "npm:nuxt-nightly@5.0.0-2611052317-a04317f",
     "nuxt-skill-hub": "^0.3.0",
     "typescript": "^6.0.3",
+    "vite-doctor": "^0.3.3",
     "vue-tsc": "^3.3.13",
     "wrangler": "^4.152.0"
   }
