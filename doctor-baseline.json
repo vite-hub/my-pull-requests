@@ -1,0 +1,232 @@
+{
+  "version": 2,
+  "fingerprintScheme": 5,
+  "doctorVersion": "0.3.3",
+  "diagnostics": [
+    {
+      "ruleId": "design-system/no-arbitrary-values",
+      "file": "app/app.vue",
+      "fingerprint": "b590df66eeabbdcf066a4180f5203cfdb5a4f9a2bb818f942687b5e283cf861d"
+    },
+    {
+      "ruleId": "design-system/no-arbitrary-values",
+      "file": "app/app.vue",
+      "fingerprint": "e5678147b4c5790f2fd0273640079daf22362e88dd0ed8909c124f1955e6903d"
+    },
+    {
+      "ruleId": "design-system/no-inline-styles",
+      "file": "app/pages/recap/[month].vue",
+      "fingerprint": "b164b8488555827ba1342d4f0c1ab556c7780a8ac93f374548fbcc9e1a1c9f60"
+    },
+    {
+      "ruleId": "nitro/h3/prefer-nitro-h3",
+      "file": "server/api/activity/index.ts",
+      "fingerprint": "30e269635d60636c9959f7405845c10f50ac788fb8f7146ff29acee6d0d0c412"
+    },
+    {
+      "ruleId": "nitro/h3/prefer-nitro-h3",
+      "file": "server/api/activity/page.ts",
+      "fingerprint": "190f222e10883c4dfc28c316b7eff30d5717db56577db4583ad8d314f681bd96"
+    },
+    {
+      "ruleId": "nitro/h3/prefer-nitro-h3",
+      "file": "server/api/recaps/[month].ts",
+      "fingerprint": "6ddd3e6f1d3585b0fc3ef89e248e541ff43f5c79af4963a9335bbbcab52891a8"
+    },
+    {
+      "ruleId": "nitro/h3/prefer-nitro-h3",
+      "file": "server/api/repositories.ts",
+      "fingerprint": "8e4f0d3308408a3d8cc52a9d9917e9a02fe9660758b3b9fe5dceea8400ea54c9"
+    },
+    {
+      "ruleId": "nitro/h3/prefer-nitro-h3",
+      "file": "server/routes/feed.xml.ts",
+      "fingerprint": "d46cc282c6afb0dc206ef072895a7f1c18c149224e04cc93c55e8e946d4709d0"
+    },
+    {
+      "ruleId": "nitro/h3/prefer-nitro-h3",
+      "file": "server/sources/contributions.ts",
+      "fingerprint": "7aef93cca99e82a1494a394e43fdcb712e7f5dde6d0f555889c84f2ae1b7491c"
+    },
+    {
+      "ruleId": "nitro/h3/prefer-nitro-h3",
+      "file": "server/utils/forge-errors.ts",
+      "fingerprint": "47e96f44a30e30b88c2e22e7585d7567687ba8cba6438400614066c1895618d5"
+    },
+    {
+      "ruleId": "nuxt/hydration/no-time-dependent-render-without-nuxttime-or-clientonly",
+      "file": "app/components/ActivityFilter.vue",
+      "fingerprint": "ee0e8b9c0f1e7c125b3ad19860e2b276fc8ec3566f4af1f596228c378141f528"
+    },
+    {
+      "ruleId": "nuxt/imports/no-explicit-auto-import",
+      "file": "server/api/recaps/[month].ts",
+      "fingerprint": "0e6c9d975b0fa06ee1d4e73df0d935368a8a9572bc6a85784d8f5156d1658e90"
+    },
+    {
+      "ruleId": "nuxt/imports/no-explicit-auto-import",
+      "file": "server/schedules/monthly.ts",
+      "fingerprint": "52e49dcd2bd615bb89401f120ede5dce5a0613ae02d0042efbfbe4c59953feb6"
+    },
+    {
+      "ruleId": "nuxt/imports/no-explicit-auto-import",
+      "file": "server/schedules/monthly.ts",
+      "fingerprint": "846675f8814e92a0de16eb65a11cd724bfab00c9eb5ad1f569a25aea8f16b4b0"
+    },
+    {
+      "ruleId": "nuxt/imports/no-explicit-auto-import",
+      "file": "server/workflows/monthly-recap/02-store.ts",
+      "fingerprint": "5c3b443952f127baa9ddfbbd200e084901746f8c77087bbd8bef4bbd127c6857"
+    },
+    {
+      "ruleId": "nuxt/imports/no-explicit-auto-import",
+      "file": "server/workflows/monthly-recap/03-send.ts",
+      "fingerprint": "abe069034ce569522c7f2c6ae7d4650830a29390dbaa0af01405ceb37a6653ec"
+    },
+    {
+      "ruleId": "nuxt/imports/no-explicit-auto-import",
+      "file": "server/workflows/monthly-recap/03-send.ts",
+      "fingerprint": "c43bb981f2fd2cdcc7e8617cc961ab72e9182625789e975ad463b3bfb6432095"
+    },
+    {
+      "ruleId": "nuxt/imports/prefer-alias-over-relative-parent",
+      "file": "server/api/activity/index.ts",
+      "fingerprint": "1c84fedbd934a8becbffac8b7d5172e3640c4d2fa3e7f7a09aadf05e5183169c"
+    },
+    {
+      "ruleId": "nuxt/imports/prefer-alias-over-relative-parent",
+      "file": "server/api/activity/page.ts",
+      "fingerprint": "5e54b0ed4f1740da64cfdbbb29f705c6cd223da610335e4a93121f198784927b"
+    },
+    {
+      "ruleId": "nuxt/imports/prefer-alias-over-relative-parent",
+      "file": "server/sources/contributions.ts",
+      "fingerprint": "d212d6476143676c50fa95db59abcfe6388b410549a94fdd3d6920404fe30dfc"
+    },
+    {
+      "ruleId": "nuxt/imports/prefer-alias-over-relative-parent",
+      "file": "server/utils/forge-activity.ts",
+      "fingerprint": "c4d6bea26901209aba737536f98ed332cd8f86ff187c29c696ccf12f549e8670"
+    },
+    {
+      "ruleId": "nuxt/imports/prefer-alias-over-relative-parent",
+      "file": "server/utils/forge.ts",
+      "fingerprint": "fe537b343f740234abf1e9caddb9e3f2e9b90f19daba5766b249bb71f26ebc54"
+    },
+    {
+      "ruleId": "nuxt/imports/prefer-alias-over-relative-parent",
+      "file": "server/utils/github-activity.ts",
+      "fingerprint": "41c5bc80ad2340406679dd13194150e1bdf200c2db0cd8d2b328561769622f31"
+    },
+    {
+      "ruleId": "nuxt/imports/prefer-alias-over-relative-parent",
+      "file": "server/workflows/monthly-recap/01-collect.ts",
+      "fingerprint": "cf28028f0479cc69c69325417128c0474d8399bdc31bf5009182443c9983be66"
+    },
+    {
+      "ruleId": "nuxt/security/prefer-useheadsafe-for-untrusted-values",
+      "file": "app/pages/index.vue",
+      "fingerprint": "1e48297a3fa1b875cabb11461a8f417aff66494844d8046a032a64c9266ccde1"
+    },
+    {
+      "ruleId": "typescript/boundaries/no-inherited-key-lookup",
+      "file": "app/components/ActivityFilter.vue",
+      "fingerprint": "1e89e3b80c54fcd497d5dc3ec19571eef7f8c6b0d4691df1446516b8581bc128"
+    },
+    {
+      "ruleId": "typescript/boundaries/no-unvalidated-deserialization",
+      "file": "server/utils/forge-activity.ts",
+      "fingerprint": "be06824886c127d025e483e9b1295bcc52338de757f7ca9a523041b9e9cd3165"
+    },
+    {
+      "ruleId": "typescript/strict/require-safety-comment-for-type-assertion",
+      "file": "app/components/ActivityFilterChips.vue",
+      "fingerprint": "88d70718afb9ec84507265d614c016c7b8c29da4fb956d58e0c49ca33920f53a"
+    },
+    {
+      "ruleId": "typescript/strict/require-safety-comment-for-type-assertion",
+      "file": "app/pages/index.vue",
+      "fingerprint": "4eee1d4639b00d243e58d63d7b27e6e54e7d699c7d3e5b2e15cc7f5a1334554e"
+    },
+    {
+      "ruleId": "typescript/strict/require-safety-comment-for-type-assertion",
+      "file": "app/pages/index.vue",
+      "fingerprint": "6f72e2dfa10c13eee0e4374df037ce9c205fd18b2c15c646a62f9f4fe44fbbd8"
+    },
+    {
+      "ruleId": "typescript/strict/require-safety-comment-for-type-assertion",
+      "file": "server/utils/forge-activity.ts",
+      "fingerprint": "22445ea1478c15b68e08c2a143a9ff86c9ee873045ae4f39ee7853ae55b017b3"
+    },
+    {
+      "ruleId": "typescript/strict/require-safety-comment-for-type-assertion",
+      "file": "server/utils/forge-activity.ts",
+      "fingerprint": "53b676717f3689e17c9ed78994d56c59e19e03726f4496957ca916a80c065df6"
+    },
+    {
+      "ruleId": "typescript/strict/require-safety-comment-for-type-assertion",
+      "file": "server/utils/forge-activity.ts",
+      "fingerprint": "e0d46ed3eef3633a54e92d1d8b9f9a292b198432d2de2a90ae5da683fe09dbac"
+    },
+    {
+      "ruleId": "typescript/strict/require-safety-comment-for-type-assertion",
+      "file": "shared/utils/activity-query.ts",
+      "fingerprint": "1ac78b50249f5dd3ad39a1e75804db068ceacebf77f16310acc5035b412e205f"
+    },
+    {
+      "ruleId": "typescript/strict/require-safety-comment-for-type-assertion",
+      "file": "shared/utils/activity-query.ts",
+      "fingerprint": "6e66fe45fb070944418b59f3abe0a396d00c154979d378ce5c6c8718fbbd2158"
+    },
+    {
+      "ruleId": "typescript/strict/require-safety-comment-for-type-assertion",
+      "file": "shared/utils/activity-query.ts",
+      "fingerprint": "74e5a9282239c5c67cb53f3b088e7dc21d0aa5b4ffdcfb25e0a6e1794eb9ec58"
+    },
+    {
+      "ruleId": "typescript/strict/require-safety-comment-for-type-assertion",
+      "file": "shared/utils/activity-query.ts",
+      "fingerprint": "c05fe6d662edcaf6d5558053711e642e0a62777b79215e429a58aea795bb944a"
+    },
+    {
+      "ruleId": "vue/component/max-props",
+      "file": "app/components/OgImage/MonthlyRecap.satori.vue",
+      "fingerprint": "f9d753f472bfaba0f815ab4adea1ee406ee2b4a8ea94d32552c5eb2aa1a47c15"
+    },
+    {
+      "ruleId": "vue/style/prefer-define-model",
+      "file": "app/components/ActivityFilter.vue",
+      "fingerprint": "432af2565ece62aee6a2c123340eb58fce80990a2e61e4e382f1513097976ab7"
+    },
+    {
+      "ruleId": "vue/style/prefer-define-model",
+      "file": "app/components/ActivityFilterChips.vue",
+      "fingerprint": "35b637e0b366b1119b6c98a44ba45c16a4b9386b16d65e28efa7abc8b2ef15a1"
+    },
+    {
+      "ruleId": "vue/template/prefer-same-name-prop-shorthand",
+      "file": "app/pages/index.vue",
+      "fingerprint": "46473ddf327d0a7c230afefbefbfb7875adecf39eac2e9ed6f1d4a80e3e6d403"
+    },
+    {
+      "ruleId": "vue/template/prefer-same-name-prop-shorthand",
+      "file": "app/pages/index.vue",
+      "fingerprint": "a44a420a322926c30fce49f61178d2a765ed6f5315c22143f1070858ecac8025"
+    },
+    {
+      "ruleId": "vue/template/prefer-same-name-prop-shorthand",
+      "file": "app/pages/index.vue",
+      "fingerprint": "b98bd4e4d6f239c041e98e7ac7b98ee703f3d6383ce08820446e74d8a2ca42e5"
+    },
+    {
+      "ruleId": "vue/template/prefer-same-name-prop-shorthand",
+      "file": "app/pages/index.vue",
+      "fingerprint": "f196f93131ba53c8f389631faab5a9afdea0f059f6ff767b20f9e519d976e167"
+    },
+    {
+      "ruleId": "vue/template/prefer-same-name-prop-shorthand",
+      "file": "app/pages/index.vue",
+      "fingerprint": "f8af764c47fed11237d57431f71bcdc06e5cf48bdd55a7016127428e8ff992fe"
+    }
+  ]
+}
