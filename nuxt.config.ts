@@ -88,8 +88,8 @@ export default defineNuxtConfig({
           }),
         },
         recap: {
-          from: env({ source: env.source('RECAP_FROM') }),
-          to: env({ source: env.source('RECAP_TO') }),
+          from: env({ optional: true, source: env.source('RECAP_FROM') }),
+          to: env({ optional: true, source: env.source('RECAP_TO') }),
         },
       },
     },

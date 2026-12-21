@@ -7,6 +7,7 @@ import renderMonthlyRecap from '#vitehub/emails/monthly-recap'
 
 export default async function (recap: MonthlyRecap) {
   const { from, to } = useServerEnv().recap
+  if (!from || !to) throw new Error('Set RECAP_FROM and RECAP_TO to send the monthly recap email.')
 
   const forge = recap.forge ?? 'GitHub'
   const [error] = await email.send({
